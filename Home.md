@@ -1,2 +1,2 @@
 Welcome to the practice- wiki!
-Hello [Profile](my profile)
+Hello [my aaaaprofile](my profile)
